@@ -1,0 +1,8 @@
+* {
+  font-family: "Inter", sans-serif;
+}
+
+.active-btn {
+  background-color: green;
+  color: white;
+}
